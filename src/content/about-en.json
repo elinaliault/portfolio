@@ -1,103 +1,127 @@
+
 {
   "presentation": {
     "HeroImg": {
       "src": "./aboutPage/aboutCvPhoto.png",
-      "alt": "Professional photo"
+      "alt": "Professional portrait"
     },
-    "sectionTitle": "As a UX/UI designer, I put my creativity at the service of your projects.",
-    "paragraph": "Starting from complexity, I make your interfaces understandable and intuitive, within a harmonious and consistent visual system.",
-    "contactButton": "Contact me",
+    "sectionTitle": "I put my creativity at the service of your projects.",
+    "paragraph": "I turn complexity into clarity, creating intuitive interfaces and communication materials within a harmonious and consistent visual system.",
+    "contactButton": "Get in touch",
     "cvButton": "Download my resume"
   },
   "skills": {
-  "sectionTitle": "Skills",
-  "content": [
-  {
-    "title": "Design and Creation",
-    "tags": ["UX/UI design", "Graphic design", "Art direction", "Design systems",
-    "Motion design", "Wireframing", "Prototyping", "Print design"]
-  },
-  {
-    "title": "Tools and Software",
-    "tags": ["Figma", "Illustrator", "InDesign", "After Effects", "Premiere Pro",
-    "Photoshop", "Fusion 360"]
-  },
-  {
-    "title": "Development and Technology",
-    "tags": ["HTML", "CSS", "JavaScript", "React", "Tailwind CSS"]
-  }]
+    "sectionTitle": "Skills",
+    "content": [
+      {
+        "title": "Design and Creative Skills",
+        "tags": ["UX/UI Design", "Graphic Design", "Art Direction", "Design System", "Motion Design", "Wireframing", "Prototyping", "Print Design"]
+      },
+      {
+        "title": "Tools and Software",
+        "tags": ["Figma", "Illustrator", "InDesign", "After Effects", "Premiere Pro", "Photoshop", "Fusion 360"]
+      },
+      {
+        "title": "Development and Technology",
+        "tags": ["HTML", "CSS", "JavaScript", "React", "Tailwind CSS"]
+      }
+    ]
   },
   "collapseSubtitles": {
     "work": {
-      "description": "Missions",
+      "description": "Responsibilities",
       "projects": "Projects"
     },
     "school": {
-      "description": "Description",
+      "description": "Overview",
       "projects": "Projects"
     }
   },
   "work": {
     "sectionTitle": "Experience",
     "content": [
-    {
-      "id": 1,
-      "icon": "./aboutPage/liasse360-logo.png",
-      "title": "Liasse 360",
-      "relatedOrg": "Liasse 360",
-      "subtitle": "UX/UI Designer",
-      "date": "September 2024 - August 2026",
-      "description": ["Head of the company's design projects", "Created the brand's visual identity guidelines", "Built a pictogram library and a design system", "Produced digital, animated and printed communication materials", "Designed the user interface mockups for the showcase website", "Translated the concept into a coherent user experience and an intuitive SaaS software interface"]
-    },
-    {
-      "id": 2,
-      "icon": "./aboutPage/maif-logo.png",
-      "title": "MAIF",
-      "relatedOrg": "MAIF",
-      "subtitle": "UI Designer",
-      "date": "May - July 2023",
-      "description": ["Managed pictogram libraries and design system components", "Created and retouched pictograms", "Mocked up marketing emails"]
-    },
-    {
-      "id": 3,
-      "icon": "./aboutPage/meubles-celio-logo.png",
-      "title": "Meubles CELIO",
-      "relatedOrg": "Meubles CELIO",
-      "subtitle": "Graphic Designer",
-      "date": "July 2022",
-      "description": ["Designed mockups for goodies and social media posts", "Created mockups of the graphic elements planned for the brand's store spaces"]
-    },
-    {
-      "id": 4,
-      "icon": "./aboutPage/mairie-niort-logo.png",
-      "title": "Mairie de Niort",
-      "relatedOrg": "Mairie de Niort",
-      "subtitle": "Graphic Designer",
-      "date": "June 2022",
-      "description": ["Created a visual identity for an internal department", "Designed the newsletter, posters and internal documents"]
-    }
-  ]},
+      {
+        "id": 1,
+        "icon": "./aboutPage/liasse360-logo.png",
+        "title": "Liasse 360",
+        "relatedOrg": "Liasse 360",
+        "subtitle": "UX/UI & Graphic Designer",
+        "date": "September 2024 – August 2026",
+        "description": [
+          "Led the company's design projects",
+          "Created the visual identity and brand guidelines",
+          "Designed print, digital and motion assets",
+          "Developed an icon library and a design system",
+          "Redesigned the company's website",
+          "Translated the initial concept into user flows, wireframes and mockups for all SaaS software features"
+        ]
+      },
+      {
+        "id": 2,
+        "icon": "./aboutPage/maif-logo.png",
+        "title": "MAIF",
+        "relatedOrg": "MAIF",
+        "subtitle": "UI Designer",
+        "date": "May – July 2023",
+        "description": [
+          "Contributed to the consistency of the design system and its components",
+          "Created and refined icons",
+          "Designed commercial email layouts"
+        ]
+      },
+      {
+        "id": 3,
+        "icon": "./aboutPage/meubles-celio-logo.png",
+        "title": "Meubles CELIO",
+        "relatedOrg": "Meubles CELIO",
+        "subtitle": "Graphic Designer",
+        "date": "July 2022",
+        "description": [
+          "Created visuals for social media and promotional merchandise",
+          "Produced mockups of the brand's spaces"
+        ]
+      },
+      {
+        "id": 4,
+        "icon": "./aboutPage/mairie-niort-logo.png",
+        "title": "City of Niort",
+        "relatedOrg": "City of Niort",
+        "subtitle": "Graphic Designer",
+        "date": "June 2022",
+        "description": [
+          "Created the visual identity for an internal department",
+          "Designed newsletters, posters and documents"
+        ]
+      }
+    ]
+  },
   "school": {
     "sectionTitle": "Education",
     "content": [
-    {
-      "id": 1,
-      "icon": "./aboutPage/gobelins-logo.png",
-      "title": "Expert in Interactive Digital Creation",
-      "subtitle": "Gobelins Paris",
-      "relatedOrg": "Gobelins Paris",
-      "date": "September 2024 - June 2026",
-      "description": ["RNCP level 7 program (master's level)", "For more informations, here is the <a href='https://www.gobelins.fr/design/formations/di51-expert-creation-numerique-interactive' class='underline' target='_blank'>link to the education detail</a>"]
-    },
-    {
-      "id": 2,
-      "icon": "./aboutPage/tourrache-logo.png",
-      "title": "DNMADE Emerging Media",
-      "subtitle": "Lycée La Tourrache",
-      "relatedOrg": "DNMADE",
-      "date": "September 2021 - June 2024",
-      "description": ["French national diploma in crafts and design (bachelor's level)", "Fundamentals of design, with a specialization in digital design"]
-    }
+      {
+        "id": 1,
+        "icon": "./aboutPage/gobelins-logo.png",
+        "title": "Advanced Degree in Interactive Digital Creation",
+        "subtitle": "Gobelins Paris",
+        "relatedOrg": "Gobelins Paris",
+        "date": "September 2024 – June 2026",
+        "description": [
+          "Level 7 RNCP qualification (Master's level)",
+          "For more information, see the <a href='https://www.gobelins.fr/design/formations/di51-expert-creation-numerique-interactive' class='underline' target='_blank'>course details</a>"
+        ]
+      },
+      {
+        "id": 2,
+        "icon": "./aboutPage/tourrache-logo.png",
+        "title": "DN MADE in Emerging Media",
+        "subtitle": "Lycée La Tourrache",
+        "relatedOrg": "DN MADE",
+        "date": "September 2021 – June 2024",
+        "description": [
+          "National Diploma in Arts and Design (Bachelor's degree level)",
+          "Foundations in design, specialising in digital design"
+        ]
+      }
     ]
   }
 }

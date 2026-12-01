@@ -4,8 +4,8 @@
       "src": "./aboutPage/aboutCvPhoto.png",
       "alt": "Photo professionnelle"
     },
-    "sectionTitle": "Designer UX/UI, je mets ma créativité au service de vos projets.",
-    "paragraph": "En partant de la complexité, je rends vos interfaces compréhensibles et intuitives en m'inscrivant dans un système visuel harmonieux et cohérent.",
+    "sectionTitle": "Je mets ma créativité au service de vos projets.",
+    "paragraph": "En partant de la complexité, je rends vos interfaces et vos supports de communication compréhensibles et intuitifs, en m’inscrivant dans un système visuel harmonieux et cohérent.",
     "contactButton": "Me contacter",
     "cvButton": "Télécharger mon CV"
   },
@@ -45,9 +45,9 @@
       "icon": "./aboutPage/liasse360-logo.png",
       "title": "Liasse 360",
       "relatedOrg": "Liasse 360",
-      "subtitle": "UX/UI Designer",
+      "subtitle": "UX/UI Designer & Graphiste",
       "date": "Septembre 2024 - Août 2026",
-      "description": ["Responsable des projets de design de l'entreprise", "Création de la charte graphique de la marque", "Constitution d'une librairie de pictogrammes et d'un design système", "Réalisation de supports de communication numériques, animés et imprimés", "Maquettage de l'interface utilisateur du site vitrine", "Traduction du concept en une expérience utilisateur cohérente et une interface logiciel SaaS intuitive"]
+      "description": ["Responsable des projets de design de l'entreprise", "Création de l'identité visuelle et de la charte graphique", "Réalisation de supports print, digitaux et animés", "Constitution d'une bibliothèque de pictogrammes et d'un design système", "Refonte du design du site vitrine", "Transformation du concept en user flows, wireframes et maquettes de toutes les fonctionnalités du logiciel SaaS"]
     },
     {
       "id": 2,
@@ -56,7 +56,7 @@
       "relatedOrg": "MAIF",
       "subtitle": "UI Designer",
       "date": "Mai - Juillet 2023",
-      "description": ["Gestion de librairies de pictogrammes et de composants du design système", "Création et retouches de pictogrammes", "Maquettage d'email commerciaux"]
+      "description": ["Contribution à la cohérence du design system et des composants", "Création et retouche de pictogrammes", "Maquettage d'emails commerciaux"]
     },
     {
       "id": 3,
@@ -65,7 +65,7 @@
       "relatedOrg": "Meubles CELIO",
       "subtitle": "Designer graphique",
       "date": "Juillet 2022",
-      "description": ["Maquettage de goodies et de posts pour les réseaux sociaux", "Réalisation de mockups des éléments graphiques prévus pour les espaces de la marque"]
+      "description": ["Création de visuels pour les réseaux sociaux et goodies", "Réalisation de mockups des espaces de la marque"]
     },
     {
       "id": 4,
@@ -74,7 +74,7 @@
       "relatedOrg": "Mairie de Niort",
       "subtitle": "Designer graphique",
       "date": "Juin 2022",
-      "description": ["Création d'une charte graphique pour un service interne", "Mise en page de la newsletter, d'affiches et de documents internes"]
+      "description": ["Création de l'identité visuelle d'un service interne", "Mise en page de newsletters, affiches et documents"]
     }
   ]},
   "school": {
