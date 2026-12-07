@@ -65,8 +65,10 @@ export function AboutIntro() {
       w-full  px-8 sm:px-10 md:px-16 lg:px-60 xl:px-60 2xl:px-80
             py-20 md:py-24">
 
-      <div className="w-full flex flex-row gap-12 md:gap-20 items-center">
-        <div className="flex flex-col gap-4 text-left">
+      <div className="w-full flex flex-col-reverse gap-8
+      sm:flex-row sm:gap-12 items-center 
+      md:gap-20">
+        <div className="flex flex-col gap-4 text-center items-center sm:text-left sm:items-start">
           <h2 className="font-(family-name:--heading) text-2xl md:text-3xl text-(--marine)">
             {t.home.aboutTitle}</h2>
           <p className="text-lg text-(--marine)">{t.home.aboutText}</p>
