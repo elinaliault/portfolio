@@ -9,7 +9,8 @@ import { SquareArrowOutUpRight, Menu } from 'lucide-react';
 function HeaderLogo({ lang }) {
     return(
         <Link to={`/${lang}/`} className="w-fit px-1 bg-(--marine) 
-        text-(--light-gray) font-(family-name:--heading)">
+        text-(--light-gray) font-(family-name:--heading)
+        whitespace-nowrap">
             Elina Liault
         </Link>
     )
@@ -22,7 +23,8 @@ function HeaderLink({ text, url, end = false, onClick }) {
             `w-fit px-1 font-(family-name:--font-text) 
             ${isActive ? `text-(--light-gray) bg-(--marine)`
             : `text-(--marine) bg-none`}
-            hover:bg-(--marine-clair) hover:text-(--marine)`
+            hover:bg-(--marine-clair) hover:text-(--marine)
+            whitespace-nowrap`
         }>{text}
         </NavLink>
     )

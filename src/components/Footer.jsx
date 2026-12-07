@@ -71,7 +71,8 @@ export default function Footer() {
             </div>
 
             {/* Contact + Sitemap columns */}
-            <div className="flex flex-row gap-16 sm:gap-24 md:gap-16 lg:gap-24 text-lg">
+            <div className="flex flex-col gap-10
+            sm:flex-row sm:gap-24 md:gap-16 lg:gap-24 text-lg">
                 <div className="flex flex-col gap-4 font-(family-name:--font-text)">
                     <h3 className="font-(family-name:--heading) text-(--marine-clair) 
                     text-xl">

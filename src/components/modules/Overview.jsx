@@ -20,7 +20,7 @@ export default function Overview({ title, paragraph, timeline, team, role, tools
           {descriptors.map((d) => {
           const value = Array.isArray(d.value) ? d.value.join(", ") : d.value;
           return (
-            <div key={d.label} className="flex gap-4">
+            <div key={d.label} className="flex gap-1 sm:gap-4">
               <dt className="w-24 shrink-0 text-(--marine)/64">{d.label}</dt>
               <dd dangerouslySetInnerHTML={{ __html: value }} />
             </div>
