@@ -67,7 +67,9 @@ export function CollapseItem({
             <button
                 type="button"
                 onClick={() => setIsOpen(!isOpen)}
-                className={`w-full px-3 py-3 sm:px-4 sm:py-4 
+                className={`w-full 
+                    px-2 py-3
+                    sm:px-4 sm:py-4 
                 text-left flex flex-wrap sm:flex-nowrap gap-2 sm:gap-4
                 justify-between items-center
                 cursor-pointer group focus:outline-none
@@ -75,9 +77,10 @@ export function CollapseItem({
                 ${isOpen ? "bg-(--mc-50)" : "bg-none"}`}
             >
                 {/* Left: optional icon + Title & Subtitle */}
-                <div className="flex items-center gap-3 min-w-0">
+                <div className="w-12/19 sm:w-auto flex flex-col sm:flex-row 
+                items-start sm:items-center gap-2 sm:gap-3 min-w-0">
                     {icon && (
-                        <img src={icon} alt="" className="w-10 h-10 sm:w-13.5 sm:h-13.5 shrink-0 object-contain" />
+                        <img src={icon} alt="" className="w-7 h-7 sm:w-13.5 sm:h-13.5 shrink-0 object-contain" />
                     )}
                     <div className="flex flex-col gap-0.5 min-w-0">
                         <h4 className="m-0 text-(--marine) text-base sm:text-xl font-(family-name:--heading)">
@@ -90,8 +93,10 @@ export function CollapseItem({
                 </div>
 
                 {/* Right: Date & Animated toggle icon */}
-                <div className="flex items-center gap-3 sm:gap-4 shrink-0">
-                    <span className="text-sm sm:text-base text-(--marine)">
+                <div className="w-6/19 sm:w-auto place-content-end
+                 flex items-center gap-3 sm:gap-4 shrink-0">
+                    <span className="text-right
+                    text-xs sm:text-sm md:text-base text-(--marine)">
                         {date}
                     </span>
 
@@ -117,16 +122,13 @@ export function CollapseItem({
 
             {/* Expandable Content Area using CSS Grid for smooth height animation */}
             <div
-                className={`grid transition-all duration-300 ease-in-out ${
-                    isOpen ? "grid-rows-[1fr] px-4 py-4 sm:px-8 sm:py-6 opacity-100 border-t border-(--marine-clair) bg-(--mc-50)"
-                     : "grid-rows-[0fr] opacity-0"
-                }`}
+                className={`grid text-sm sm:text-base 
+                    transition-all duration-300 ease-in-out 
+                    ${isOpen ? "grid-rows-[1fr] px-4 py-4 sm:px-8 sm:py-6 opacity-100 border-t border-(--marine-clair) bg-(--mc-50)"
+                     : "grid-rows-[0fr] opacity-0"}`
+                    }
             >
                 <div className="overflow-hidden flex flex-col gap-3">
-                    {/* <p
-                    className="text-left m-0 text-sm sm:text-base text-(--marine)"
-                    dangerouslySetInnerHTML={{ __html: description }}
-                    /> */}
                     {description && (
                         <div className="flex flex-col gap-3 text-left mb-4">
                             <p className="bg-(--marine-clair) w-fit px-1">{collapseSubtitles.description}</p>
