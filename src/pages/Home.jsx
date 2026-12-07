@@ -13,9 +13,9 @@ function RecentProjects() {
     const recentProjects = projects.slice(0, 4);
 
     return (
-        <section className="px-4 mb-44">
+        <section className="px-4 mb-32 sm:mb-44">
             {/* Header row: title + subtitle */}
-            <div className="flex flex-col gap-2 text-left mb-10">
+            <div className="flex flex-col gap-2 text-left mb-8 sm:mb-10">
                 <h2 className="w-fit px-2 m-0
                 bg-(--marine) text-(--light-gray)
                 text-2xl sm:text-3xl font-(family-name:--heading)">
@@ -28,7 +28,7 @@ function RecentProjects() {
 
             {/* Project grid — same layout as the full Projects page */}
             <div className="grid grid-cols-1 sm:grid-cols-2
-            gap-12 md:gap-18 mb-20">
+            gap-8 sm:gap-12 md:gap-18 mb-6 sm:mb-20">
                 {recentProjects.map((project, index) => (
                     <ProjectCard
                         key={project.url ?? index}
@@ -47,7 +47,7 @@ function RecentProjects() {
             </div>
 
             {/* Button: centered below the grid */}
-            <div className="flex justify-center mt-16">
+            <div className="flex justify-center mt-10 sm:mt-16">
                 <Button
                     text={t.home.viewAllProjects}
                     to={`/${lang}/projets`}
@@ -88,10 +88,10 @@ export default function Home() {
 
   return (
     <>
-      <div className="text-left w-fit m-auto py-6 flex flex-col">
-        <div className="relative inline-block mt-26 mb-7 w-fit">
+      <div className="text-left w-fit m-auto pt-6 sm:py-6 flex flex-col">
+        <div className="relative inline-block mt-4 sm:mt-26 mb-5 sm:mb-7 w-fit">
             <h1 className="font-(family-name:--heading)
-            text-(--marine) text-4xl sm:text-7xl"
+            text-(--marine) text-2xl sm:text-7xl"
             dangerouslySetInnerHTML={{ __html: t.home.pagesTitle }} />
              <span 
                 className="text-[2.5rem] text-(--marine-clair) 
@@ -138,16 +138,6 @@ export default function Home() {
                 aria-hidden="true"
             >
                {t.home.keywords.ux}
-            </span>
-            {/* mobile only */}
-             <span 
-                className="text-[2.5rem] text-(--marine-clair) 
-                absolute -top-8 left-94
-                rotate-[-16deg]
-                inline sm:hidden"
-                aria-hidden="true"
-            >
-                ✽
             </span>
         </div>
         <p className="text-base sm:text-lg">{t.home.pagesSubtitle} </p>

@@ -10,7 +10,7 @@ const variants = {
         hover:shadow-none hover:translate-x-1 hover:translate-y-1`,
 };
 const textSizes = {
-    normal: `px-5 py-1.5 text-xl`,
+    normal: `px-5 py-1.5 text-base sm:text-xl`,
     small: `px-3 py-2 text-sm`
 }
 
