@@ -13,9 +13,12 @@ function FilterPill({ text, variant, onClick }) {
             border-2 border-(--marine-clair) shadow-(--shadow-marine)
             hover:shadow-none hover:translate-x-1 hover:translate-y-1`,
     };
-    const classes = `w-fit px-3 py-0.5 rounded-full
-            flex items-center gap-2
-            font-(family-name:--font-text) text-lg
+    const classes = `w-fit rounded-full
+            px-2 py-0
+            sm:px-3 sm:py-0.5
+            flex items-center 
+            font-(family-name:--font-text) 
+            text-base sm:text-lg
             transition-all duration-200 ease-out
             cursor-pointer
             ${variants[variant]}`;
@@ -51,8 +54,8 @@ export default function Projects() {
 
     return (
         <>
-            <div className="mt-16 flex flex-col items-center gap-6 mb-16">
-                <div className="relative inline-block mt-2 mb-2">
+            <div className="mt-10 sm:mt-16 flex flex-col items-center gap-5 sm:gap-6 mb-16">
+                <div className="relative inline-block sm:mt-2 sm:mb-2">
                     <h1 className="font-(family-name:--heading)
                     text-(--marine) text-4xl sm:text-8xl text-center">
                         {t.projects.pagesTitle}
@@ -73,7 +76,7 @@ export default function Projects() {
                 </p>
 
                 {/* Filter bar */}
-                <div className="flex flex-wrap justify-center gap-2 sm:gap-3 mb-12 px-4">
+                <div className="flex flex-wrap justify-center gap-3 mb-4 sm:mb-12 px-4">
                     <FilterPill
                         text={t.projects.filters.all}
                         variant={activeFilter === "all" ? "primary" : "secondary"}
@@ -92,7 +95,7 @@ export default function Projects() {
 
             {filteredProjects.length > 0 ? (
                 <div className="grid grid-cols-1 sm:grid-cols-2 
-                gap-12 md:gap-18 mb-48">
+                gap-12 md:gap-18 mb-32 sm:mb-48">
                     {filteredProjects.map((project, index) => (
                         <ProjectCard
                             key={project.url ?? index}
