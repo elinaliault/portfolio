@@ -99,7 +99,7 @@ function OtherProjects({ lang, t, projects, currentUrl }) {
             </h4>
 
             {/* Project grid — same layout as the full Projects page */}
-            <div className="grid grid-cols-2
+            <div className="grid grid-cols-1 sm:grid-cols-2
             gap-12 md:gap-18 mb-20">
                 {otherProjects.map((project, index) => (
                     <ProjectCard
