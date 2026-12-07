@@ -76,7 +76,7 @@ export function AboutIntro() {
             text={t.home.aboutButton} to={`/${lang}/about`} />
         </div>
         <img src={t.home.aboutImg.src} 
-        alt={t.home.aboutImg.src} className="max-w-xs"/>
+        alt={t.home.aboutImg.src} className="max-w-3xs sm:max-w-xs"/>
       </div>
       </section>
     )
