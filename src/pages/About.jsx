@@ -26,14 +26,19 @@ export default function About() {
   return (
     <>
       {/* Presentation */}
-      <div className="w-full flex flex-row gap-12 md:gap-22 items-center my-24">
+      <div className="w-full flex flex-col sm:flex-row 
+      gap-8 sm:gap-12 md:gap-22 items-center 
+      mt-12 mb-24 sm:my-24">
         <img src={about.presentation.HeroImg.src} 
-        alt={about.presentation.HeroImg.alt} className="max-w-xs"/>
-        <div className="flex flex-col gap-4 text-left">
+        alt={about.presentation.HeroImg.alt} 
+        className="w-3/5 sm:w-2/5 max-w-3xs sm:max-w-xs"/>
+        <div className="flex flex-col gap-4 
+        text-center sm:text-left items-center sm:items-start">
           <h2 className="font-(family-name:--heading) text-2xl md:text-3xl text-(--marine)">
             {about.presentation.sectionTitle}</h2>
           <p className="text-lg text-(--marine) mb-3">{about.presentation.paragraph}</p>
-          <div className="flex flex-wrap gap-4">
+          <div className="flex flex-wrap gap-4 
+          place-content-around sm:place-content-between">
             <Button variant="primary" icon={Mail}  
             text={about.presentation.contactButton} href="mailto:elina.liault@gmail.com" />
             <Button variant="secondary" icon={Download}
