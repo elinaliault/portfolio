@@ -520,10 +520,10 @@
             "type": "overview",
             "id": "overview",
             "label": "Vue d'ensemble",
-            "paragraph": "<mark>Comment représenter visuellement la symbolique d'une couleur ?</mark> Telle était la question centrale de ce projet. <br />Ma binôme et moi avons ainsi, par le biai d'un <mark>court métrage de 30 secondes,</mark> tenté de représenter la symbolique de la couleur choisie : le <mark>violet.</mark>",
+            "paragraph": "<mark>Comment représenter visuellement la symbolique d'une couleur ?</mark> Telle était la question centrale de ce projet. <br />Ma binôme et moi avons ainsi, par le biais d'un <mark>court métrage de 30 secondes,</mark> tenté de représenter la symbolique de la couleur choisie : le violet.",
             "timeline": "1 semaine",
             "team": "En binôme avec Daria Molchanova",
-            "role": "Participation à l'idéation et au tournage <br /> Montage vidéo et Design sonore",
+            "role": "Co-idéation et au tournage <br /> Montage vidéo et Design sonore",
             "tools": ["After Effects"]
             },
             {
@@ -531,7 +531,7 @@
             "id": "research",
             "label": "Recherche",
             "title": "La symbolique du violet",
-            "paragraph": "Pour commercer, nous avons rassemblé tout les éléments qui nous <mark>faisais penser au violet</mark> et à sa symbolique."
+            "paragraph": "Pour commencer, nous avons rassemblé tous les éléments qui nous <mark>faisaient penser au violet</mark> et à sa symbolique."
             },
             {
             "type": "image",
@@ -544,7 +544,7 @@
             "id": "ideation",
             "label": "Idéation",
             "title": "Illustrer une symbolique",
-            "paragraph": "En s'appuyant sur les différentes symboliques du violet, nous avons cherché <mark>différentes idées de représentations visuelles.</mark> Quatres scènes en sont ressorties, que nous avons ensuite tournées."
+            "paragraph": "En s'appuyant sur les différentes symboliques du violet, nous avons cherché <mark>différentes idées de représentations visuelles.</mark> Quatre scènes en sont ressorties, que nous avons ensuite tournées."
             },
             {
             "type": "imageGrid",
@@ -585,7 +585,7 @@
             {
             "type": "titleParagraph",
             "title": "Bilan",
-            "paragraph": "En réalisant toutes les étapes de la création d'une vidéo, ce projet m'a permis de me rendre compte de tout ce processus tout en me permettant d'approfondir ma maîtrise d'After Effects."
+            "paragraph": "La réalisation de toutes les étapes de la création d'une vidéo m'a permis de prendre conscience de l'ensemble du processus, tout en approfondissant ma maîtrise d'After Effects."
             }
             
         ]
